@@ -1,6 +1,5 @@
-### Commands:
-<> - Required [] - Optional
-* /morehearts - Will display all commands for this plugin.
+### Commands: <> - Required [] - Optional
+* /morehearts - Will display all commands for MoreHearts.
 * /morehearts add <player> <amount> - Give this guy some hearts!
 * /morehearts set <player> <amount> - Set extra hearts for a player.
 * /morehearts remove <player> <amount> - Remove hearts for a player.
@@ -11,8 +10,7 @@
 * /morehearts version - Displays the version of MoreHearts.
 * /morehearts refresh - Refresh everything :D
 * /morehearts reset <ResetPassword> - Will reset the config :O (you can find/change the password in the config)
-
-* /hearts - Display current health.   
+* /hearts - Display current health.
 
 
 ### Permissions:
