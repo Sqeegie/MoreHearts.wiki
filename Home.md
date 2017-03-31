@@ -6,7 +6,8 @@ This plugin allows admins to give additional (or take away) health to certain us
 * Healthbars.
 * Customizable hotbar healthbars.
 * Set the default hearts.
-* Set hearts for groups or users. (Custom permissions.)
+* Set/add hearts for specific users.
+* Custom Permissions.
 * Enable/disable in specific worlds.
 * In-game commands.
 * Config and data files.
