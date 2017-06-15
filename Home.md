@@ -11,3 +11,5 @@ This plugin allows admins to give additional (or take away) health to certain us
 * Enable/disable in specific worlds.
 * In-game commands.
 * Config and data files.
+
+Please note that the maximum health MC allows is 1024 hearts.
