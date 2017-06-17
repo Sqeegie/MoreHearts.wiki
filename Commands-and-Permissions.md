@@ -1,5 +1,5 @@
 ### Commands: <> - Required [] - Optional
-* /morehearts - Will display all commands for MoreHearts.
+* /morehearts help - Will display all commands for MoreHearts.
 * /morehearts add <player> <amount> - Give this guy some hearts!
 * /morehearts set <player> <amount> - Set extra hearts for a player.
 * /morehearts remove <player> <amount> - Remove hearts for a player.
@@ -15,7 +15,7 @@
 
 ### Permissions:
 * morehearts.* - Allows use of everything in morehearts.
-* morehearts.help - Allows use of /morehearts.
+* morehearts.help - Allows use of /morehearts help.
 * morehearts.add - Allows use of /morehearts add.
 * morehearts.set - Allows use of /morehearts set.
 * morehearts.remove - Allows use of /morehearts remove.
